@@ -5804,3 +5804,33 @@ Re-audited from first principles with a fresh unicode-aware (`Intl.Segmenter` gr
 - **Loop remains blocked on the same Sunny-only item, now 66 runs deep: provide `.env` (GSC + Bing + IndexNow creds).** Without live CTR/position data, Steps 3-4 (weak-CTR and striking-distance rewrites) cannot run, and the objective title/meta backlog is empty, so any further edits would be churn that risks harm.
 - **Strongly consider pausing this schedule or dropping it to weekly until `.env` lands.** Sixty-six consecutive no-op runs produce log noise for no SEO gain; a weekly cadence preserves the drift-check safety net without churn. (Recommended since Run 53; the schedule is Sunny's to change.)
 - **No push notification sent this run.** Run 44 (2026-08-13) already notified Sunny of this identical, unchanged `.env` blocker; Runs 45-96 correctly stayed silent for the same reason. Nothing has changed. The next notification should fire only when the blocker changes (creds land -> resume live optimisation) or a genuine new issue appears.
+
+---
+
+## Run 98 — 2026-12-03
+
+**Mode:** Pattern-based only. No `.env` in repo root, so GSC + Bing + IndexNow live pulls were skipped (data files for 2026-12-03 record the skip reason). This is the **67th consecutive credential-less run**.
+
+### Source state — no SEO drift
+- Session started on `master` at `af92af3` (the Run 97 log commit). Fetched `origin/master`: also `af92af3` — Run 97 pushed cleanly, **0 ahead / 0 behind**. Working tree clean. No unpublished work stranded.
+- This is a fresh clone; the old human baseline `7a106cd` is not in local history, so drift was checked against the clean working tree instead: `git status` shows no modified `src/`/`public/` files. Nothing has drifted.
+
+### No objective work performed — backlog exhausted (independently re-audited this run)
+Re-audited from first principles with a fresh unicode-aware (`Intl.Segmenter` grapheme count) script rather than trusting the prior log:
+- **Titles** (objects carrying a `slug`/`url`/`path` alongside `title` in `src/data/*.json`): **79 total, 0 over 60 chars, 0 under 30 chars, 0 duplicates** — all unique.
+- **Meta descriptions** (same slug/url-bearing objects): **79 total, 0 over 155 chars, 0 em dash**. Inline `description="…"` props in `src/**/*.astro`: **10 total, 0 over 155, 0 em dash**.
+- **Em-dash title separators:** the `" — "` page-title separator house style (70 of 79 titles) is unchanged and remains a deferred **Sunny cosmetic call** (Runs 42-97). No CTR data behind a sitewide swap; it would be churn, not a Step 4 length/keyword/power-word improvement.
+- No new indexable pages added that would need titles/metas.
+
+**Conclusion:** no data-free pattern-based meta work exists that would improve rather than churn. Backlog remains genuinely exhausted.
+
+### Data summary
+- GSC: skipped (no creds). Bing: skipped (no creds). No live CTR / position / impression data available. No data fabricated.
+
+### IndexNow
+- Skipped — no `INDEXNOW_KEY`. No page edits this run, so nothing to submit regardless.
+
+### Recommendations for Run 99
+- **Loop remains blocked on the same Sunny-only item, now 67 runs deep: provide `.env` (GSC + Bing + IndexNow creds).** Without live CTR/position data, Steps 3-4 (weak-CTR and striking-distance rewrites) cannot run, and the objective title/meta backlog is empty, so any further edits would be churn that risks harm.
+- **Strongly consider pausing this schedule or dropping it to weekly until `.env` lands.** Sixty-seven consecutive no-op runs produce log noise for no SEO gain; a weekly cadence preserves the drift-check safety net without churn. (Recommended since Run 53; the schedule is Sunny's to change.)
+- **No push notification sent this run.** Run 44 (2026-08-13) already notified Sunny of this identical, unchanged `.env` blocker; Runs 45-97 correctly stayed silent for the same reason. Nothing has changed. The next notification should fire only when the blocker changes (creds land -> resume live optimisation) or a genuine new issue appears.
