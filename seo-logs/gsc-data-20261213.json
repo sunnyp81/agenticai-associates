@@ -1,0 +1,6 @@
+{
+  "status": "skipped",
+  "reason": "No .env file found in repo root. GSC_SERVICE_ACCOUNT_EMAIL / GSC_PRIVATE_KEY not available.",
+  "date": "2026-12-13",
+  "run": 102
+}
